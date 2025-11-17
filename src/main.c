@@ -1,9 +1,10 @@
 
 
 /* * *********************************************************
-Sample code to get communicate Microbit V2 with nrf Connect
-This code is only for educational purposes
-My device name is called "microbio" check out prj.conf to change the name
+El codigo habilita el BLE para mandar como Notifiable la lectura de la 
+temperatura que ademas se muestra en la matriz de leds como texto en SCROLL
+y manda como Notifiable el conteo de cuantas veces se han oprimido los botones A y B
+todo en un mismo servicio pero en caracteristicas diferentes
 * ********************************************************* */
 
 #include <zephyr/kernel.h>
